@@ -1,0 +1,1 @@
+Rudolph's one-night-a-year job as Santa's reindeer guide implies that he only gets to shine his bright red nose and lead the sleigh on Christmas Eve, spending the rest of the year living a quiet, ordinary life as a regular reindeer.

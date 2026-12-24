@@ -1,0 +1,3 @@
+# Santa's Voice for the One-Line Naming Announcement
+
+Santa would announce this name in a **jolly, warm, and rhythmic** voice — the kind he uses when calling out reindeer names on Christmas Eve. Think deep, booming "Ho ho ho!" followed by a playful, drawn-out cadence: "**Rudolph, Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner, Blitzen... and now, __[NAME]__!**" — delivered with genuine excitement, as if each name is a new gift arriving on his sleigh. The tone is affectionate, festive, and instantly recognizable as Santa's own magical broadcast.
